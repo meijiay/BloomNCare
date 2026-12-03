@@ -17,9 +17,10 @@ BloomNCare is a Unity-based plant care application designed to help users organi
 
 - Unity
 - C#
-- Vuforia Engine
-- TextMesh Pro
+- Vuforia
 - Unity UI
+- TextMesh Pro
+- PlayerPrefs
 
 ## Project Structure
 
@@ -49,7 +50,17 @@ BloomNCare/
 | NoteManager.cs | Saves personal plant notes |
 | PlantNameEdit.cs | Allows users to rename plants |
 
-## Development
+## My Contributions
 
-Developed as part of an augmented reality application project using Unity and C#.
+- Developed the first-time setup experience.
+- Worked on final application improvements.
+- Tested the application and helped fix UI and interaction issues.
+
+## Team
+
+Developed as a collaborative team project for CIS 4930.
+
+- Cameron Tippins: My Plants screen, dashboard integration, and pet safety.
+- Esmeralda Curri: Plant selection and independent plant profiles.
+- Jiayin Mei: First-time setup, final improvements, and testing.
 
