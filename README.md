@@ -1,4 +1,5 @@
-# BloomNCare 🌱
+# 🌱 BloomNCare
+
 ### An Interactive Plant Care & Augmented Reality Application
 
 BloomNCare is a Unity-based plant care application designed to help users organize and manage their plants while keeping track of their individual care needs.
@@ -11,7 +12,7 @@ BloomNCare is a Unity-based plant care application designed to help users organi
 - **Sunlight Management:** View and customize sunlight requirements.
 - **Pet Safety Information:** Identify plants as pet-safe, toxic, or unknown.
 - **Personalized Profiles:** Edit plant names and save personal notes.
-- **Augmented Reality:** Explore the application's AR experience.
+- **Augmented Reality:** Display plant information through an interactive AR dashboard.
 
 ## Technologies Used
 
@@ -26,11 +27,13 @@ BloomNCare is a Unity-based plant care application designed to help users organi
 
 ```text
 BloomNCare/
+│
 ├── Assets/
 │   ├── Scenes/
-│   ├── Prefabs/
 │   ├── Scripts/
+│   ├── Prefabs/
 │   └── ...
+│
 ├── Packages/
 ├── ProjectSettings/
 └── README.md
@@ -60,7 +63,20 @@ BloomNCare/
 
 Developed as a collaborative team project for CIS 4930.
 
-- Cameron Tippins: My Plants screen, dashboard integration, and pet safety.
-- Esmeralda Curri: Plant selection and independent plant profiles.
-- Jiayin Mei: First-time setup, final improvements, and testing.
+- **Cameron Tippins:** My Plants screen, dashboard integration, and pet safety.
+- **Esmeralda Curri:** Plant selection and independent plant profiles.
+- **Jiayin Mei:** First-time setup, final improvements, and testing.
+
+## Download
+
+Download the final Unity package here:
+
+[**Bloom & Care – Final Version (v1.0)**](https://github.com/meijiay/BloomNCare/releases/tag/v1.0)
+
+To import the project into Unity:
+
+1. Download the `.unitypackage` file from the release.
+2. Open your Unity project.
+3. Go to **Assets → Import Package → Custom Package**.
+4. Select the downloaded file and import the assets.
 
