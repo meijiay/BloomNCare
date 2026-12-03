@@ -1,2 +1,55 @@
-# BloomNCare
-Unity-based plant care application designed to help users organize and manage their plants while keeping track of their individual care needs.
+# BloomNCare 🌱
+### An Interactive Plant Care & Augmented Reality Application
+
+BloomNCare is a Unity-based plant care application designed to help users organize and manage their plants while keeping track of their individual care needs.
+
+## Features
+
+- **Plant Selection:** Browse and select plants through an interactive carousel.
+- **My Plants:** Save, view, select, and delete plant profiles.
+- **Plant Care Tracking:** Track watering schedules and update watering records.
+- **Sunlight Management:** View and customize sunlight requirements.
+- **Pet Safety Information:** Identify plants as pet-safe, toxic, or unknown.
+- **Personalized Profiles:** Edit plant names and save personal notes.
+- **Augmented Reality:** Explore the application's AR experience.
+
+## Technologies Used
+
+- Unity
+- C#
+- Vuforia Engine
+- TextMesh Pro
+- Unity UI
+
+## Project Structure
+
+```text
+BloomNCare/
+├── Assets/
+│   ├── Scenes/
+│   ├── Prefabs/
+│   ├── Scripts/
+│   └── ...
+├── Packages/
+├── ProjectSettings/
+└── README.md
+```
+
+## Main Scripts
+
+| Script | Purpose |
+|---|---|
+| PlantManager.cs | Manages plant profiles and saved plants |
+| PlantCarousel.cs | Handles plant carousel selection |
+| PlantSelectionManager.cs | Controls plant selection interface |
+| MyPlantsManager.cs | Displays and manages saved plants |
+| WaterPlant.cs | Manages watering records |
+| SunlightManager.cs | Handles sunlight preferences |
+| PlantPetSafety.cs | Stores plant pet-safety information |
+| NoteManager.cs | Saves personal plant notes |
+| PlantNameEdit.cs | Allows users to rename plants |
+
+## Development
+
+Developed as part of an augmented reality application project using Unity and C#.
+
